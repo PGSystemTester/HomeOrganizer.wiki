@@ -1,0 +1,1 @@
+Locations is a field that ItemsOwnedTable.
