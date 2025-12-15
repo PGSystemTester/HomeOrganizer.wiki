@@ -1,0 +1,1 @@
+The term home is intended to be the top node of potential locations.
